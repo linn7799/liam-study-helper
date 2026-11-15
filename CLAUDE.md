@@ -17,7 +17,7 @@ The parent adds teacher material and asks Claude to build study content for an u
 1. Read everything in `kallmaterial/<ämne>/<område>/` (use the pdf skill for PDFs; read photos as images). List the concepts, terms and anything the teacher marks as important ("viktigt", "kom ihåg", learning goals / "mål", glossaries).
 2. Split the content into 4–8 **delområden** that follow the teacher's structure.
 3. Write `docs/amnen/<ämne>/<område>.js` (schema below). Aim for 8–12 questions per delområde, mixing all question types and three difficulty levels (1 = recall a fact, 2 = understand/compare, 3 = explain/apply). The test usually has "förklara"-questions, so include `fritext` questions with `nyckelord`.
-4. Add or update the entry in `docs/amnen/katalog.js` (with `provdatum` if known).
+4. Add or update the entry in `docs/amnen/katalog.js` (with `provdatum` if known). After the test, set `arkiverad: true` on the entry to hide it from the start page (the content and progress stay; it is still listed under Framsteg).
 5. Validate: run `node tools/validate.mjs` and fix every error (warnings are worth a look too).
 6. Test the topic in the browser: start the `studiehjalp` server (`.claude/launch.json`), open `/docs/`, read a lesson, run a quiz.
 7. Tell the parent what was built, which delområden there are, and anything in the material you were unsure about.

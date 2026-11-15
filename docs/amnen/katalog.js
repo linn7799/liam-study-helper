@@ -3,7 +3,7 @@ registreraKatalog([
     id: "biologi",
     namn: "Biologi",
     omraden: [
-      { id: "biologi/ryggradslosa-djur", titel: "Ryggradslösa djur", fil: "amnen/biologi/ryggradslosa-djur.js" }
+      { id: "biologi/ryggradslosa-djur", titel: "Ryggradslösa djur", fil: "amnen/biologi/ryggradslosa-djur.js", arkiverad: true }
     ]
   },
   {
@@ -17,14 +17,14 @@ registreraKatalog([
     id: "so",
     namn: "SO",
     omraden: [
-      { id: "so/antiken", titel: "Antiken", fil: "amnen/so/antiken.js", provdatum: "2026-11-11" }
+      { id: "so/antiken", titel: "Antiken", fil: "amnen/so/antiken.js", provdatum: "2026-11-11", arkiverad: true }
     ]
   },
   {
     id: "modersmal",
     namn: "Modersmål engelska",
     omraden: [
-      { id: "modersmal/australia-and-new-zealand", titel: "Australia and New Zealand", fil: "amnen/modersmal/australia-and-new-zealand.js", provdatum: "2026-11-10" }
+      { id: "modersmal/australia-and-new-zealand", titel: "Australia and New Zealand", fil: "amnen/modersmal/australia-and-new-zealand.js", provdatum: "2026-11-10", arkiverad: true }
     ]
   }
 ]);

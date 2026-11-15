@@ -316,11 +316,14 @@
     const tim = new Date().getHours();
     const halsning = tim < 10 ? T.godMorgon : tim < 18 ? T.hej : T.godKvall;
     const delar = [el("h1", null, `${halsning}, ${T.namn}!`), el("p", { class: "muted" }, T.startIntro)];
-    if (!allaOmraden().length) delar.push(el("p", null, T.ingaAmnen));
+    // Arkiverade områden (arkiverad: true i katalog.js) visas inte på startsidan, men finns kvar under Framsteg.
+    const synliga = (amne) => (amne.omraden || []).filter((o) => !o.arkiverad);
+    if (!KATALOG.some((amne) => synliga(amne).length)) delar.push(el("p", null, T.ingaAmnen));
     const ladda = [];
     for (const amne of KATALOG) {
+      if (!synliga(amne).length) continue;
       delar.push(el("div", { class: "subject-label" }, amne.namn));
-      for (const om of amne.omraden || []) {
+      for (const om of synliga(amne)) {
         const a = AMNEN[om.id];
         if (!a) ladda.push(om.id);
         const m = a ? behorskning(a, a.fragor) : 0;
