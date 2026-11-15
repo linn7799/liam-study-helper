@@ -7,6 +7,13 @@ registreraKatalog([
     ]
   },
   {
+    id: "fysik",
+    namn: "Fysik",
+    omraden: [
+      { id: "fysik/materia", titel: "Materia", fil: "amnen/fysik/materia.js", provdatum: "2026-11-20" }
+    ]
+  },
+  {
     id: "so",
     namn: "SO",
     omraden: [
