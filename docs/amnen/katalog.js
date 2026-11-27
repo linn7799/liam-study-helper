@@ -17,7 +17,8 @@ registreraKatalog([
     id: "so",
     namn: "SO",
     omraden: [
-      { id: "so/antiken", titel: "Antiken", fil: "amnen/so/antiken.js", provdatum: "2026-11-11", arkiverad: true }
+      { id: "so/antiken", titel: "Antiken", fil: "amnen/so/antiken.js", provdatum: "2026-11-11", arkiverad: true },
+      { id: "so/levnadsregler", titel: "Levnadsregler och klimat", fil: "amnen/so/levnadsregler.js", provdatum: "2026-12-04" }
     ]
   },
   {
