@@ -10,7 +10,8 @@ registreraKatalog([
     id: "fysik",
     namn: "Fysik",
     omraden: [
-      { id: "fysik/materia", titel: "Materia", fil: "amnen/fysik/materia.js", provdatum: "2026-11-20" }
+      { id: "fysik/materia", titel: "Materia", fil: "amnen/fysik/materia.js", provdatum: "2026-11-20", arkiverad: true },
+      { id: "fysik/ellara", titel: "Ellära", fil: "amnen/fysik/ellara.js", provdatum: "2026-12-11" }
     ]
   },
   {
